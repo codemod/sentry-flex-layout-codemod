@@ -1,0 +1,17 @@
+{
+  "name": "sentry-flex-layout",
+  "version": "0.1.0",
+  "description": "Transform CSS-IN-JS styled components to Sentry Flex Layout components",
+  "type": "module",
+  "dependencies": {
+    "@jssg/utils": "^0.0.1"
+  },
+  "devDependencies": {
+    "@codemod.com/jssg-types": "^1.3.0",
+    "typescript": "^5.8.3"
+  },
+  "scripts": {
+    "test": "bunx codemod@latest jssg test -l tsx ./scripts/codemod.ts",
+    "check-types": "tsc --noEmit"
+  }
+}

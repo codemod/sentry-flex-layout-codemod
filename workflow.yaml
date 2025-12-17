@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/codemod/codemod/refs/heads/main/schemas/workflow.json
+
+version: "1"
+
+nodes:
+  - id: apply-transforms
+    name: Transform CSS-IN-JS to Flex Components
+    type: automatic
+    steps:
+      - name: "Convert styled flex divs to Flex components"
+        js-ast-grep:
+          js_file: scripts/codemod.ts
+          language: "tsx"
+          # Enable workspace-level semantic analysis for .references()
+          semantic_analysis: workspace
+          include:
+            - "**/*.ts"
+            - "**/*.tsx"
+            - "**/*.js"
+            - "**/*.jsx"
+          exclude:
+            - "**/node_modules/**"
+            - "**/*.test.ts"
+            - "**/*.test.tsx"
+            - "**/*.spec.ts"
+            - "**/*.spec.tsx"
+            - "**/tests/**"

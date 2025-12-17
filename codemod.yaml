@@ -1,0 +1,20 @@
+schema_version: "1.0"
+
+name: "sentry-flex-layout"
+version: "0.1.1"
+description: "Transform CSS-IN-JS styled components to Sentry Flex Layout components"
+author: "Author <author@example.com>"
+license: "MIT"
+workflow: "workflow.yaml"
+
+
+targets:
+  languages: ["typescript"]
+
+keywords: ["transformation", "migration"]
+
+registry:
+  access: "public"
+  visibility: "public"
+
+capabilities: []
